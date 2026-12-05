@@ -1,0 +1,12 @@
+metin = input("Bir metin giriniz: ")
+yeni_metin = ""
+adet = 0
+
+for karakter in metin:
+    if karakter == " ":
+        adet += 1
+        continue
+    yeni_metin += karakter
+
+print("Yeni metin:", yeni_metin)
+print("Silinen boşluk sayısı:", adet)
